@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inter', sans-serif;
+}
+
+body{
+    background-color: #101828;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+}
+.entireCanvas{
+
+    width: 500px;
+    height: auto;
+    background-color: #101828;
+    align-items: center;
+    margin-top: 10%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+}
+
+.addTeam{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.35rem;
+    align-items: center;
+}
+.addTeam .icon{
+    color: #a2a3a5;
+   font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.addTeam h4{
+    color: white;
+    font-weight: 500;
+    ;
+}
+.subTitle p{
+    color: #a2a3a5;
+    text-align: center;
+    font-size: 14px;
+    width: 100%;
+    line-height: 1.25rem;
+    font-weight: 300;
+
+}
+
+
+form{
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem
+}
+input{
+    background-color: #1C2433;
+    padding: 12px 10px;
+    border: #253043 0.5px solid ;
+
+    border-radius: 6px;
+    width: 90%;
+}
+
+button{
+    background-color: #615FFF;
+    color: #fff;
+    padding: 12px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 30%;
+}
+
+
+.teamMembersSection{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.teamMembersTitle{
+    width: 90%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    border-bottom: #717171 0.5px solid;
+    padding-bottom: 0.5rem;
+    
+}
+.teamMembersTitle h5{
+    color:#717171;
+    font-size: .875re;
+    font-weight: 400;
+    padding-bottom: 0.5rem;
+}
+
+
+.allMembers{
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: .5rem;
+    margin-bottom: 1rem;
+}
+.members{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.6rem;
+    padding: .6rem 0;
+    border-bottom: #717171 0.5px solid;
+}
+
+.leftContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    
+}.userAvatar img{
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+
+
+}
+
+.userName{
+    color: white;
+}
+.department{
+    color: white;
+    font-size: 12px;
+}
+
+.invite{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.invite .icon{
+    color: #717171;
+    font-size: 12px;
+}
+
+
+.invite  button{
+    background-color: #101828;
+    color: #fff;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
